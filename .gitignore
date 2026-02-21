@@ -1,0 +1,9 @@
+*.o
+applet/
+*~
+*.orig
+*.rej
+*.bak
+
+.vscode
+build/
